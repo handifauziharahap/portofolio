@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#050914] text-slate-200 font-sans antialiased selection:bg-blue-600 selection:text-white min-h-screen overflow-x-hidden relative;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050914;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e3a8a;
+  border-radius: 4px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
+
+/* Cyber grid background */
+.cyber-grid {
+  background-size: 50px 50px;
+  background-image: 
+    linear-gradient(to right, rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+}
+
+/* Royal & Ice border glow utilities */
+.neon-border {
+  border: 1px solid rgba(59, 130, 246, 0.32);
+  box-shadow: 0 0 18px -3px rgba(37, 99, 235, 0.22);
+}
+.neon-border-hover:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 0 25px -2px rgba(56, 189, 248, 0.35);
+}
+
+/* Text stroke effect for background massive headline */
+.stroke-text {
+  -webkit-text-stroke: 1.5px rgba(186, 230, 253, 0.18);
+  color: transparent;
+}
+
+/* Smooth glass container */
+.glass-panel {
+  background: rgba(11, 21, 47, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* Invert signature to crisp metallic Ice White */
+.signature-white {
+  filter: invert(1) brightness(2.2) contrast(1.8) drop-shadow(0 0 12px rgba(56, 189, 248, 0.45));
+}
+
+/* Clean portrait display with subtle bottom pedestal blend */
+.portrait-clean {
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.85));
+}
